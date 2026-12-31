@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_black" android:padding="16dp">
+
+    <LinearLayout android:orientation="vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView android:text="CUSTOM CROSSHAIR"
+            android:textColor="@color/red_neon" android:textSize="20sp"
+            android:textStyle="bold" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <com.fireaimx.panel.view.CrosshairView android:id="@+id/crosshair_view"
+            android:layout_width="match_parent" android:layout_height="240dp"
+            android:layout_marginTop="12dp" />
+
+        <Spinner android:id="@+id/spinner_shape"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+        <TextView android:text="Size" android:textColor="@color/text_secondary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_size" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:text="Thickness" android:textColor="@color/text_secondary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_thick" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:text="Opacity" android:textColor="@color/text_secondary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_alpha" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:text="Rotation" android:textColor="@color/text_secondary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_rot" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout android:orientation="horizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <Button android:id="@+id/btn_red" android:text="Red"
+                style="@style/NeonButton" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_green" android:text="Green"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_blue" android:text="Blue"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_white" android:text="White"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

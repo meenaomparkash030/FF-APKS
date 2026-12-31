@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="@color/bg_black">
+
+    <com.fireaimx.panel.view.AimTargetView android:id="@+id/headshot_target"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="12dp">
+        <Button android:id="@+id/btn_start" android:text="Start"
+            style="@style/NeonButton" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/btn_stop" android:text="Stop"
+            style="@style/NeonButton.Ghost" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

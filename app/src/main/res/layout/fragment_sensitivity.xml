@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_black" android:padding="16dp">
+
+    <LinearLayout android:orientation="vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView android:text="SENSITIVITY PANEL"
+            android:textColor="@color/red_neon" android:textSize="20sp"
+            android:textStyle="bold" android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+        <!-- Six sliders -->
+        <TextView android:id="@+id/tv_general" android:textColor="@color/text_primary"
+            android:text="general: 50" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_general" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:id="@+id/tv_redDot" android:textColor="@color/text_primary"
+            android:text="redDot: 50" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_redDot" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:id="@+id/tv_scope2x" android:textColor="@color/text_primary"
+            android:text="scope2x: 50" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_scope2x" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:id="@+id/tv_scope4x" android:textColor="@color/text_primary"
+            android:text="scope4x: 50" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_scope4x" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:id="@+id/tv_sniper" android:textColor="@color/text_primary"
+            android:text="sniper: 50" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_sniper" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:id="@+id/tv_freeLook" android:textColor="@color/text_primary"
+            android:text="freeLook: 50" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar android:id="@+id/sk_freeLook" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout android:orientation="horizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <Button android:id="@+id/btn_rush" android:text="Rush"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_sniper" android:text="Sniper"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_balanced" android:text="Balanced"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_pro" android:text="Pro"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <LinearLayout android:orientation="horizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <Button android:id="@+id/btn_save" android:text="Save"
+                style="@style/NeonButton" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_reset" android:text="Reset"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_copy" android:text="Copy"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btn_export" android:text="Export"
+                style="@style/NeonButton.Ghost" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

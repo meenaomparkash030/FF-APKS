@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="@color/bg_black"
+    android:padding="16dp">
+
+    <TextView android:text="GFX SETTINGS"
+        android:textColor="@color/red_neon" android:textSize="20sp"
+        android:textStyle="bold" android:layout_marginBottom="12dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <RadioGroup android:id="@+id/gfx_group"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RadioButton android:id="@+id/gfx_smooth" android:text="Smooth"
+            android:textColor="@color/text_primary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <RadioButton android:id="@+id/gfx_balanced" android:text="Balanced"
+            android:textColor="@color/text_primary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <RadioButton android:id="@+id/gfx_performance" android:text="Performance"
+            android:textColor="@color/text_primary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <RadioButton android:id="@+id/gfx_battery" android:text="Battery Saver"
+            android:textColor="@color/text_primary"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </RadioGroup>
+
+    <TextView android:id="@+id/gfx_note"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>
